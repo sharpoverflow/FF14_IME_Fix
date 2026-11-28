@@ -1,0 +1,12 @@
+# Local builds, release assets and migration backups
+/build/
+/dist/
+/local-backup/
+
+# Visual Studio and local diagnostic files
+/.vs/
+*.vcxproj.user
+*.suo
+*.pdb
+*.obj
+*.log

@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FF14IMEFix", "projects\FF14IMEFix.vcxproj", "{A3F14E1F-1F00-4A3E-9B5C-1E2D0C0FF14E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FF14IMEHook", "projects\FF14IMEHook.vcxproj", "{B4F14E1F-2F01-4B3F-8C6D-2F3E1D10F14E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FF14IMEHookSelfTest", "projects\FF14IMEHookSelfTest.vcxproj", "{C5F14E1F-3F02-4C4F-9D7E-3F4F2E20F14E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3F14E1F-1F00-4A3E-9B5C-1E2D0C0FF14E}.Debug|x64.ActiveCfg = Debug|x64
+		{A3F14E1F-1F00-4A3E-9B5C-1E2D0C0FF14E}.Debug|x64.Build.0 = Debug|x64
+		{A3F14E1F-1F00-4A3E-9B5C-1E2D0C0FF14E}.Release|x64.ActiveCfg = Release|x64
+		{A3F14E1F-1F00-4A3E-9B5C-1E2D0C0FF14E}.Release|x64.Build.0 = Release|x64
+		{B4F14E1F-2F01-4B3F-8C6D-2F3E1D10F14E}.Debug|x64.ActiveCfg = Debug|x64
+		{B4F14E1F-2F01-4B3F-8C6D-2F3E1D10F14E}.Debug|x64.Build.0 = Debug|x64
+		{B4F14E1F-2F01-4B3F-8C6D-2F3E1D10F14E}.Release|x64.ActiveCfg = Release|x64
+		{B4F14E1F-2F01-4B3F-8C6D-2F3E1D10F14E}.Release|x64.Build.0 = Release|x64
+		{C5F14E1F-3F02-4C4F-9D7E-3F4F2E20F14E}.Debug|x64.ActiveCfg = Debug|x64
+		{C5F14E1F-3F02-4C4F-9D7E-3F4F2E20F14E}.Debug|x64.Build.0 = Debug|x64
+		{C5F14E1F-3F02-4C4F-9D7E-3F4F2E20F14E}.Release|x64.ActiveCfg = Release|x64
+		{C5F14E1F-3F02-4C4F-9D7E-3F4F2E20F14E}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
